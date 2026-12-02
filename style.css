@@ -496,54 +496,61 @@ footer {
     margin-top: 50px;
   }
 
+  #left-box {
+    margin: 0 auto;
+    max-width: 80%;
+  }
+
   #right-box {
-    margin-right: 50px;
+    margin: 0 auto;
+    max-width: 80%;
   }
 
   .emfimage {
     min-width: 300px;
-    position: absolute;
-    z-index: -1;
-    left: 150px;
-    top: 55px;
-
+    display: block;
+    position: static;
+    margin: 0 auto;
   }
 
   .emf-flex-image {
     align-items: center;
-    display: flex;
-    flex-direction: column;
+    display: inline;
+    position: static;
+    margin-top: 50px;
   }
 
   .sb-image {
     min-width: 200px;
-    position: absolute;
-    z-index: -1;
-    top: 90px;
-    left: 1px;
+    display: block;
+    position: static;
+    margin: 0 auto;
   }
 
   .sb-flex-image {
     align-items: center;
-    display: flex;
-    flex-direction: column;
+    display: inline;
+    position: static;
   }
 
   .estes-image {
     min-width: 200px;
-    position: absolute;
-    z-index: -1;
-    left: 0px;
-    top: 650px;
+    display: block;
+    position: static;
+    margin: 0 auto;
   }
 
   .rp-image {
     min-width: 200px;
-    position: absolute;
-    z-index: -1;
-    left: 220px;
-    top: 100px;
+    display: block;
+    position: static;
+    margin: 0 auto;
+  }
 
+  .rp-flex-image {
+    align-items: center;
+    display: inline;
+    position: static;
   }
 
   .background-image-locations {
