@@ -501,11 +501,11 @@ footer {
   }
 
   .emfimage {
-    min-width: 350px;
+    min-width: 300px;
     position: absolute;
     z-index: -1;
     left: 150px;
-    top: 50px;
+    top: 55px;
 
   }
 
@@ -530,19 +530,19 @@ footer {
   }
 
   .estes-image {
-    min-width: 300px;
+    min-width: 200px;
     position: absolute;
     z-index: -1;
     left: 0px;
-    top: 500px;
+    top: 650px;
   }
 
   .rp-image {
     min-width: 200px;
     position: absolute;
     z-index: -1;
-    left: 250px;
-    top: 5px;
+    left: 220px;
+    top: 100px;
 
   }
 
