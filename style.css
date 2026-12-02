@@ -492,19 +492,20 @@ footer {
     background-size: 500px;
   }
 
-  #right-box {
-    margin: 0 auto;
-    align-items: left;
+  #eq-container {
+    margin-top: 50px;
   }
 
-  #left-box {
-    margin: 0 auto;
-    align-items: left;
+  #right-box {
+    margin-right: 50px;
   }
 
   .emfimage {
-    min-width: 300px;
-    position: flex;
+    min-width: 350px;
+    position: absolute;
+    z-index: -1;
+    left: 150px;
+    top: 50px;
 
   }
 
@@ -518,8 +519,8 @@ footer {
     min-width: 200px;
     position: absolute;
     z-index: -1;
-    top: 20px;
-    left: 0px;
+    top: 90px;
+    left: 1px;
   }
 
   .sb-flex-image {
